@@ -15,7 +15,11 @@ description: |
   space. Local inference requires a supported NVIDIA GPU and driver.
 
   The desktop can also share the freetoken snap's engine and models
-  instead of downloading a separate engine.
+  instead of downloading a separate engine. If the connections are missing,
+  connect both before selecting the shared backend:
+
+     sudo snap connect freetoken-desktop:server freetoken:server
+     sudo snap connect freetoken-desktop:models freetoken:models
 
   This snap uses the official Linux desktop package. Desktop updates
   are delivered through the Snap Store.
