@@ -64,6 +64,7 @@ apps:
       - removable-media
       - network
       - network-bind
+      - network-status
       - browser-support
       - shmem
       - server
