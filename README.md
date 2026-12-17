@@ -93,4 +93,4 @@ Builds use the pinned desktop release; there is no desktop HEAD build without pu
 
 ## License
 
-Snap packaging: [MIT](LICENSE).
+Snap packaging: [MIT](https://github.com/sidalit/freetoken-desktop-snap/blob/main/LICENSE).
