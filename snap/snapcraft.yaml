@@ -5,24 +5,33 @@ title: FreeToken Desktop
 icon: snap/gui/freetoken-desktop.png
 summary: Manage local language models with FreeToken Desktop
 description: |
-  FreeToken Desktop manages local language models, engine installation,
-  model downloads and an OpenAI-compatible inference server from a
-  native desktop application.
+  FreeToken Desktop manages local language models, engine installation, model
+  downloads and an OpenAI-compatible inference server from a native desktop
+  application.
 
-  Open FreeToken Desktop and use Install to download its Python engine
-  and CUDA dependencies. Models and the engine are stored under
-  ~/snap/freetoken-desktop/common and require several gigabytes of disk
-  space. Local inference requires a supported NVIDIA GPU and driver.
+  **Requirements**
 
-  The desktop can also share the freetoken snap's engine and models
-  instead of downloading a separate engine. If the connections are missing,
-  connect both before selecting the shared backend:
+  Local inference needs a supported NVIDIA GPU and driver, and several
+  gigabytes of free disk space.
+
+  **Getting started**
+
+  Open FreeToken Desktop from your application menu and choose Install to
+  download its engine. Then download a model and start it.
+
+  **Settings**
+
+  Settings, models and the engine are stored in
+  ~/snap/freetoken-desktop/common.
+
+  **Access**
+
+  FreeToken Desktop can open files in your home directory. It can also share
+  the engine and models of the freetoken snap, which is experimental. If these
+  connections are missing, run:
 
      sudo snap connect freetoken-desktop:server freetoken:server
      sudo snap connect freetoken-desktop:models freetoken:models
-
-  This snap uses the official Linux desktop package. Desktop updates
-  are delivered through the Snap Store.
 grade: stable
 confinement: strict
 website: https://www.flashml.ai/
